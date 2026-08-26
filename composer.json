@@ -7,7 +7,7 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.2",
-        "spryker-shop/availability-widget": "^1.4.0",
+        "spryker-shop/availability-widget": "^1.5.0",
         "spryker/availability": "^9.32.0",
         "spryker/availability-gui": "^7.1.0",
         "spryker/availability-storage": "^2.11.0",
@@ -25,7 +25,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202606.x-dev"
+            "dev-master": "202608.x-dev"
         }
     },
     "suggest": {
